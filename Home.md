@@ -1,1 +1,1 @@
-Welcome to the KonduitBot wiki!
+Welcome to the СonduitBot wiki!
