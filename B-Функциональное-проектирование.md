@@ -12,5 +12,7 @@
 
 
 ## 1.3 uml class
+![image](https://user-images.githubusercontent.com/23360147/206442979-322f44d6-a7df-4141-89c1-5d1cfd5c98ad.png)
 
 ## 1.4 uml sequense
+![image](https://user-images.githubusercontent.com/23360147/206440633-bd03e55e-e857-4e4b-a1e9-84885aad54e0.png)
